@@ -15,7 +15,7 @@ Once we get our reverse shell, we can list the `/home` directory content to see 
 
 When enumerating the processes with `ps aux` command, we notice a "Jupiter" app is running locally, as `analyst` .When we look closely, we notice its token is exposed. We now can use to authenticate.
 
-But, the Jupiter web interface is running internally, making it unaccessible directly from the internet. We now decide to use `chisel` to forward that port to our own machine.
+However, the Jupiter web interface is running internally, making it unaccessible directly from the internet. We now decide to use `chisel` to forward that port to our own machine.
 
 Once we have successfully forwarded that port to our machine, we can reach the Jupiter app using our browser, on localhost. There is a possibility to run a shell as `analyst`. /analyst/user.txt is now readable, congrats!
 
