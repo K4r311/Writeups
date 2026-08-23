@@ -1,1 +1,1 @@
-Making writeups of the boxes i clear.
+Making writeups for the boxes i solve.
